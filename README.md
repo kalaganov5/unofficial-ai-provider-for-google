@@ -2,6 +2,9 @@
 
 A Google AI (Gemini) provider for the [PHP AI Client](https://github.com/WordPress/php-ai-client) SDK. Works as both a Composer package and a WordPress plugin.
 
+Это форк официального решения, но здесь есть возможность изменить домен, где заблокирован Google.
+
+
 ## Requirements
 
 - PHP 7.4 or higher
